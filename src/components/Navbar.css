@@ -1,0 +1,9 @@
+
+.navbar ul {
+  display: flex;         /* Pone los elementos uno al lado del otro */
+  list-style: none;      /* Quita los puntos negros */
+  gap: 30px;             /* Crea el espacio perfecto entre cada palabra */
+  justify-content: center; /* Centra todo el menú en la pantalla */
+  background-color: #ffffff; 
+  padding: 15px; 
+}

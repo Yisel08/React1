@@ -1,0 +1,9 @@
+.footer {
+  background-color:#e9ecef;
+  color: #0d0d0d;
+  text-align: center;
+  padding: 15px;
+  margin-top: 15px;/*espacio externo superior */
+  font-size: 14px; /*tamaño de la letra*/
+
+}
